@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Valentine 💘</title>
+    <style>
+        body {
+            background: pink;
+            text-align: center;
+            margin-top: 120px;
+            font-family: Arial;
+        }
+        h1 {
+            color: #b30059;
+        }
+        button {
+            padding: 12px 25px;
+            font-size: 18px;
+            border-radius: 8px;
+            border: none;
+            cursor: pointer;
+            margin: 20px;
+        }
+        .yes {
+            background-color: #ff4d6d;
+            color: white;
+        }
+        .no {
+            background-color: #555;
+            color: white;
+        }
+    </style>
+
+    <script>
+        function thinkAgain() {
+            alert("Think again 😌💖");
+            window.location.href = "/";
+        }
+    </script>
+</head>
+<body>
+
+    <h1>💖 Will you be my Valentine? 💖</h1>
+
+    <a href="/yes"><button class="yes">YES 💕</button></a>
+    <button class="no" onclick="thinkAgain()">NO 💔</button>
+
+</body>
+</html>
